@@ -1,0 +1,90 @@
+
+/* Main application */
+.stApp {
+    background-color: #ffffff;
+    color: #172033;
+}
+
+/* Main content */
+.block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #14243b;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2 {
+    color: #b53939;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    color: #172033;
+}
+
+/* Buttons */
+.stButton > button,
+.stFormSubmitButton > button {
+    background-color: #2563eb;
+    color: rgb(170, 228, 157);
+    border: none;
+    border-radius: 10px;
+    min-height: 44px;
+    width: 100%;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background-color: #1d4ed8;
+    color: rgb(98, 106, 220);
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background-color: #e39d9d;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #8db5ea;
+    box-shadow: 0 4px 12px #0000000a;
+}
+
+/* Forms */
+[data-testid="stForm"] {
+    background-color: #7856e8;
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid #0a70f4;
+}
+
+/* Welcome banner */
+.welcome-banner {
+    background: linear-gradient(
+        120deg, #14243b, #2563eb
+    );
+    color: white;
+    padding: 32px;
+    border-radius: 18px;
+    margin-bottom: 24px;
+}
+
+.welcome-banner h1 {
+    color: white;
+    margin: 0;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: #64748b;
+    padding: 20px;
+    font-size: 13px;
+}

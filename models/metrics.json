@@ -1,0 +1,19 @@
+{
+  "best_model": "Linear Regression",
+  "training_records": 3840,
+  "testing_records": 960,
+  "mae": 10.58838912265029,
+  "rmse": 16.902923931932833,
+  "r2": 0.9260267603131251,
+  "model_comparison": {
+    "Baseline": {
+      "validation_mae": 40.83611197916667
+    },
+    "Linear Regression": {
+      "validation_mae": 10.329276181097084
+    },
+    "Random Forest": {
+      "validation_mae": 13.37424112859623
+    }
+  }
+}
